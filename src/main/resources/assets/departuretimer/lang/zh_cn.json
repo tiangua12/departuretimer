@@ -1,0 +1,8 @@
+{
+    "departuretimer.display_source.departure_countdown": "发车倒计时",
+    "create.display_source.departure_countdown.countdown": "倒计时",
+    "create.display_source.departure_countdown.elapsed": "正计时",
+    "create.display_source.departure_countdown.mode": "显示模式",
+    "create.display_source.departure_countdown.threshold": "显示阈值",
+    "create.display_source.departure_countdown.format_tooltip": "使用 {} 作为秒数的占位符。\n例如：{}s 或 {}秒"
+}

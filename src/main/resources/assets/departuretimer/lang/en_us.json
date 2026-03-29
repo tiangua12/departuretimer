@@ -1,0 +1,8 @@
+{
+    "departuretimer.display_source.departure_countdown": "Departure Countdown",
+    "create.display_source.departure_countdown.countdown": "Countdown",
+    "create.display_source.departure_countdown.elapsed": "Elapsed",
+    "create.display_source.departure_countdown.mode": "Mode",
+    "create.display_source.departure_countdown.threshold": "Threshold",
+    "create.display_source.departure_countdown.format_tooltip": "Use {} as placeholder for the seconds.\nExample: {}s or {} sec"
+}

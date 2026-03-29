@@ -1,0 +1,8 @@
+{
+    "departuretimer.display_source.departure_countdown": "Обратный отсчёт отправления",
+    "create.display_source.departure_countdown.countdown": "Обратный отсчёт",
+    "create.display_source.departure_countdown.elapsed": "Прошло времени",
+    "create.display_source.departure_countdown.mode": "Режим",
+    "create.display_source.departure_countdown.threshold": "Порог",
+    "create.display_source.departure_countdown.format_tooltip": "Используйте {} в качестве заполнителя для секунд.\nПример: {}с или {} сек"
+}
